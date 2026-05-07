@@ -1,0 +1,49 @@
+# Privacy Policy — PoketPrice
+
+**Last updated: May 7, 2026**
+
+## Overview
+
+PoketPrice is a Chrome extension for looking up Pokémon TCG card prices. This policy explains what data is collected, how it is used, and your rights.
+
+## Data We Collect
+
+PoketPrice does not collect, transmit, or share any personal data.
+
+All data the extension stores is kept locally on your device using Chrome's built-in `chrome.storage` API:
+
+| Data | Where | Purpose |
+|---|---|---|
+| Saved collection (card IDs + price snapshots) | `chrome.storage.local` | Persists your collection between sessions |
+| Recent searches (up to 3 queries) | `chrome.storage.local` | Shows search history in the search box |
+| Filter cache (set + rarity lists) | `chrome.storage.local` | Avoids redundant API calls |
+| App size preference | `chrome.storage.local` | Remembers your Small/Large setting |
+| Active session (current search + view) | `chrome.storage.session` | Restores state when you reopen the popup |
+
+None of this data ever leaves your device.
+
+## Third-Party API
+
+When you search for a card, PoketPrice sends the card name to the [Pokémon TCG API](https://pokemontcg.io) (`api.pokemontcg.io`). This request contains only the search query — no user identifiers, no location data, nothing personal. Please refer to the Pokémon TCG API's own privacy policy for how they handle requests.
+
+## Permissions
+
+PoketPrice requests the following Chrome permissions:
+
+- **storage** — to save your collection, preferences, and session locally
+- **host access to `api.pokemontcg.io`** — to fetch card data and prices
+- **host access to `images.pokemontcg.io`** — to load card images
+
+No other permissions are requested or used.
+
+## Children's Privacy
+
+PoketPrice does not knowingly collect data from anyone, including children under 13.
+
+## Changes to This Policy
+
+If this policy changes, the updated version will be posted in this file with a new "Last updated" date.
+
+## Contact
+
+If you have questions, open an issue on the [PoketPrice GitHub repository](https://github.com).
